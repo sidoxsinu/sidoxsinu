@@ -74,7 +74,7 @@
     
             @keyframes riseBar_0 {
               0% { height: 0px; y: 240px; opacity: 0; }
-              100% { height: 2.5px; y: 237.5px; opacity: 1; }
+              100% { height: 3.8px; y: 236.2px; opacity: 1; }
             }
             .chart-bar-0 {
               animation: riseBar_0 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
@@ -83,7 +83,7 @@
 
             @keyframes riseBar_1 {
               0% { height: 0px; y: 240px; opacity: 0; }
-              100% { height: 3.8px; y: 236.2px; opacity: 1; }
+              100% { height: 2.5px; y: 237.5px; opacity: 1; }
             }
             .chart-bar-1 {
               animation: riseBar_1 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
@@ -92,7 +92,7 @@
 
             @keyframes riseBar_2 {
               0% { height: 0px; y: 240px; opacity: 0; }
-              100% { height: 2.5px; y: 237.5px; opacity: 1; }
+              100% { height: 12.8px; y: 227.2px; opacity: 1; }
             }
             .chart-bar-2 {
               animation: riseBar_2 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
@@ -101,7 +101,7 @@
 
             @keyframes riseBar_3 {
               0% { height: 0px; y: 240px; opacity: 0; }
-              100% { height: 12.8px; y: 227.2px; opacity: 1; }
+              100% { height: 27.1px; y: 212.9px; opacity: 1; }
             }
             .chart-bar-3 {
               animation: riseBar_3 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
@@ -110,7 +110,7 @@
 
             @keyframes riseBar_4 {
               0% { height: 0px; y: 240px; opacity: 0; }
-              100% { height: 27.1px; y: 212.9px; opacity: 1; }
+              100% { height: 17.6px; y: 222.4px; opacity: 1; }
             }
             .chart-bar-4 {
               animation: riseBar_4 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
@@ -119,7 +119,7 @@
 
             @keyframes riseBar_5 {
               0% { height: 0px; y: 240px; opacity: 0; }
-              100% { height: 17.6px; y: 222.4px; opacity: 1; }
+              100% { height: 43.7px; y: 196.3px; opacity: 1; }
             }
             .chart-bar-5 {
               animation: riseBar_5 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
@@ -128,7 +128,7 @@
 
             @keyframes riseBar_6 {
               0% { height: 0px; y: 240px; opacity: 0; }
-              100% { height: 43.7px; y: 196.3px; opacity: 1; }
+              100% { height: 11.9px; y: 228.1px; opacity: 1; }
             }
             .chart-bar-6 {
               animation: riseBar_6 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
@@ -137,7 +137,7 @@
 
             @keyframes riseBar_7 {
               0% { height: 0px; y: 240px; opacity: 0; }
-              100% { height: 11.9px; y: 228.1px; opacity: 1; }
+              100% { height: 14.7px; y: 225.3px; opacity: 1; }
             }
             .chart-bar-7 {
               animation: riseBar_7 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
@@ -146,7 +146,7 @@
 
             @keyframes riseBar_8 {
               0% { height: 0px; y: 240px; opacity: 0; }
-              100% { height: 14.7px; y: 225.3px; opacity: 1; }
+              100% { height: 14.2px; y: 225.8px; opacity: 1; }
             }
             .chart-bar-8 {
               animation: riseBar_8 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
@@ -155,7 +155,7 @@
 
             @keyframes riseBar_9 {
               0% { height: 0px; y: 240px; opacity: 0; }
-              100% { height: 14.2px; y: 225.8px; opacity: 1; }
+              100% { height: 92.6px; y: 147.4px; opacity: 1; }
             }
             .chart-bar-9 {
               animation: riseBar_9 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
@@ -164,7 +164,7 @@
 
             @keyframes riseBar_10 {
               0% { height: 0px; y: 240px; opacity: 0; }
-              100% { height: 92.6px; y: 147.4px; opacity: 1; }
+              100% { height: 47.5px; y: 192.5px; opacity: 1; }
             }
             .chart-bar-10 {
               animation: riseBar_10 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
@@ -173,7 +173,7 @@
 
             @keyframes riseBar_11 {
               0% { height: 0px; y: 240px; opacity: 0; }
-              100% { height: 47.5px; y: 192.5px; opacity: 1; }
+              100% { height: 2.5px; y: 237.5px; opacity: 1; }
             }
             .chart-bar-11 {
               animation: riseBar_11 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
@@ -230,136 +230,136 @@
 
     <!-- Monthly Bars -->
     
-        <!-- Month Dec: 0 commits -->
+        <!-- Month Jan: 8 commits -->
         <g>
           <!-- Base track -->
           <rect x="58.0" y="145" width="32" height="95" rx="5" fill="#1b1b22" opacity="0.6" />
           <!-- Animated Bar -->
-          <rect class="chart-bar-0" x="58.0" y="237.5" width="32" height="2.5" rx="5" fill="#22222e" />
-          
+          <rect class="chart-bar-0" x="58.0" y="236.2" width="32" height="3.8" rx="5" fill="#58a6ff" />
+          <text x="74" y="230.2" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700" class="font-mono">8</text>
           <!-- Month label below -->
-          <text x="74" y="258" text-anchor="middle" fill="#888891" font-size="11" font-weight="500" class="font-sans">Dec</text>
-        </g>
-        
-        <!-- Month Jan: 8 commits -->
-        <g>
-          <!-- Base track -->
-          <rect x="122.0" y="145" width="32" height="95" rx="5" fill="#1b1b22" opacity="0.6" />
-          <!-- Animated Bar -->
-          <rect class="chart-bar-1" x="122.0" y="236.2" width="32" height="3.8" rx="5" fill="#58a6ff" />
-          <text x="138" y="230.2" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700" class="font-mono">8</text>
-          <!-- Month label below -->
-          <text x="138" y="258" text-anchor="middle" fill="#888891" font-size="11" font-weight="500" class="font-sans">Jan</text>
+          <text x="74" y="258" text-anchor="middle" fill="#888891" font-size="11" font-weight="500" class="font-sans">Jan</text>
         </g>
         
         <!-- Month Feb: 0 commits -->
         <g>
           <!-- Base track -->
-          <rect x="186.0" y="145" width="32" height="95" rx="5" fill="#1b1b22" opacity="0.6" />
+          <rect x="122.0" y="145" width="32" height="95" rx="5" fill="#1b1b22" opacity="0.6" />
           <!-- Animated Bar -->
-          <rect class="chart-bar-2" x="186.0" y="237.5" width="32" height="2.5" rx="5" fill="#22222e" />
+          <rect class="chart-bar-1" x="122.0" y="237.5" width="32" height="2.5" rx="5" fill="#22222e" />
           
           <!-- Month label below -->
-          <text x="202" y="258" text-anchor="middle" fill="#888891" font-size="11" font-weight="500" class="font-sans">Feb</text>
+          <text x="138" y="258" text-anchor="middle" fill="#888891" font-size="11" font-weight="500" class="font-sans">Feb</text>
         </g>
         
         <!-- Month Mar: 27 commits -->
         <g>
           <!-- Base track -->
-          <rect x="250.0" y="145" width="32" height="95" rx="5" fill="#1b1b22" opacity="0.6" />
+          <rect x="186.0" y="145" width="32" height="95" rx="5" fill="#1b1b22" opacity="0.6" />
           <!-- Animated Bar -->
-          <rect class="chart-bar-3" x="250.0" y="227.2" width="32" height="12.8" rx="5" fill="#58a6ff" />
-          <text x="266" y="221.2" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700" class="font-mono">27</text>
+          <rect class="chart-bar-2" x="186.0" y="227.2" width="32" height="12.8" rx="5" fill="#58a6ff" />
+          <text x="202" y="221.2" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700" class="font-mono">27</text>
           <!-- Month label below -->
-          <text x="266" y="258" text-anchor="middle" fill="#888891" font-size="11" font-weight="500" class="font-sans">Mar</text>
+          <text x="202" y="258" text-anchor="middle" fill="#888891" font-size="11" font-weight="500" class="font-sans">Mar</text>
         </g>
         
         <!-- Month Apr: 57 commits -->
         <g>
           <!-- Base track -->
-          <rect x="314.0" y="145" width="32" height="95" rx="5" fill="#1b1b22" opacity="0.6" />
+          <rect x="250.0" y="145" width="32" height="95" rx="5" fill="#1b1b22" opacity="0.6" />
           <!-- Animated Bar -->
-          <rect class="chart-bar-4" x="314.0" y="212.9" width="32" height="27.1" rx="5" fill="#ffaa33" />
-          <text x="330" y="206.9" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700" class="font-mono">57</text>
+          <rect class="chart-bar-3" x="250.0" y="212.9" width="32" height="27.1" rx="5" fill="#ffaa33" />
+          <text x="266" y="206.9" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700" class="font-mono">57</text>
           <!-- Month label below -->
-          <text x="330" y="258" text-anchor="middle" fill="#888891" font-size="11" font-weight="500" class="font-sans">Apr</text>
+          <text x="266" y="258" text-anchor="middle" fill="#888891" font-size="11" font-weight="500" class="font-sans">Apr</text>
         </g>
         
         <!-- Month May: 37 commits -->
         <g>
           <!-- Base track -->
-          <rect x="378.0" y="145" width="32" height="95" rx="5" fill="#1b1b22" opacity="0.6" />
+          <rect x="314.0" y="145" width="32" height="95" rx="5" fill="#1b1b22" opacity="0.6" />
           <!-- Animated Bar -->
-          <rect class="chart-bar-5" x="378.0" y="222.4" width="32" height="17.6" rx="5" fill="#ffaa33" />
-          <text x="394" y="216.4" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700" class="font-mono">37</text>
+          <rect class="chart-bar-4" x="314.0" y="222.4" width="32" height="17.6" rx="5" fill="#ffaa33" />
+          <text x="330" y="216.4" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700" class="font-mono">37</text>
           <!-- Month label below -->
-          <text x="394" y="258" text-anchor="middle" fill="#888891" font-size="11" font-weight="500" class="font-sans">May</text>
+          <text x="330" y="258" text-anchor="middle" fill="#888891" font-size="11" font-weight="500" class="font-sans">May</text>
         </g>
         
         <!-- Month Jun: 92 commits -->
         <g>
           <!-- Base track -->
-          <rect x="442.0" y="145" width="32" height="95" rx="5" fill="#1b1b22" opacity="0.6" />
+          <rect x="378.0" y="145" width="32" height="95" rx="5" fill="#1b1b22" opacity="0.6" />
           <!-- Animated Bar -->
-          <rect class="chart-bar-6" x="442.0" y="196.3" width="32" height="43.7" rx="5" fill="#e54d2e" />
-          <text x="458" y="190.3" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700" class="font-mono">92</text>
+          <rect class="chart-bar-5" x="378.0" y="196.3" width="32" height="43.7" rx="5" fill="#e54d2e" />
+          <text x="394" y="190.3" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700" class="font-mono">92</text>
           <!-- Month label below -->
-          <text x="458" y="258" text-anchor="middle" fill="#888891" font-size="11" font-weight="500" class="font-sans">Jun</text>
+          <text x="394" y="258" text-anchor="middle" fill="#888891" font-size="11" font-weight="500" class="font-sans">Jun</text>
         </g>
         
         <!-- Month Jul: 25 commits -->
         <g>
           <!-- Base track -->
-          <rect x="506.0" y="145" width="32" height="95" rx="5" fill="#1b1b22" opacity="0.6" />
+          <rect x="442.0" y="145" width="32" height="95" rx="5" fill="#1b1b22" opacity="0.6" />
           <!-- Animated Bar -->
-          <rect class="chart-bar-7" x="506.0" y="228.1" width="32" height="11.9" rx="5" fill="#58a6ff" />
-          <text x="522" y="222.1" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700" class="font-mono">25</text>
+          <rect class="chart-bar-6" x="442.0" y="228.1" width="32" height="11.9" rx="5" fill="#58a6ff" />
+          <text x="458" y="222.1" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700" class="font-mono">25</text>
           <!-- Month label below -->
-          <text x="522" y="258" text-anchor="middle" fill="#888891" font-size="11" font-weight="500" class="font-sans">Jul</text>
+          <text x="458" y="258" text-anchor="middle" fill="#888891" font-size="11" font-weight="500" class="font-sans">Jul</text>
         </g>
         
         <!-- Month Aug: 31 commits -->
         <g>
           <!-- Base track -->
-          <rect x="570.0" y="145" width="32" height="95" rx="5" fill="#1b1b22" opacity="0.6" />
+          <rect x="506.0" y="145" width="32" height="95" rx="5" fill="#1b1b22" opacity="0.6" />
           <!-- Animated Bar -->
-          <rect class="chart-bar-8" x="570.0" y="225.3" width="32" height="14.7" rx="5" fill="#ffaa33" />
-          <text x="586" y="219.3" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700" class="font-mono">31</text>
+          <rect class="chart-bar-7" x="506.0" y="225.3" width="32" height="14.7" rx="5" fill="#ffaa33" />
+          <text x="522" y="219.3" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700" class="font-mono">31</text>
           <!-- Month label below -->
-          <text x="586" y="258" text-anchor="middle" fill="#888891" font-size="11" font-weight="500" class="font-sans">Aug</text>
+          <text x="522" y="258" text-anchor="middle" fill="#888891" font-size="11" font-weight="500" class="font-sans">Aug</text>
         </g>
         
         <!-- Month Sep: 30 commits -->
         <g>
           <!-- Base track -->
-          <rect x="634.0" y="145" width="32" height="95" rx="5" fill="#1b1b22" opacity="0.6" />
+          <rect x="570.0" y="145" width="32" height="95" rx="5" fill="#1b1b22" opacity="0.6" />
           <!-- Animated Bar -->
-          <rect class="chart-bar-9" x="634.0" y="225.8" width="32" height="14.2" rx="5" fill="#ffaa33" />
-          <text x="650" y="219.8" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700" class="font-mono">30</text>
+          <rect class="chart-bar-8" x="570.0" y="225.8" width="32" height="14.2" rx="5" fill="#ffaa33" />
+          <text x="586" y="219.8" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700" class="font-mono">30</text>
           <!-- Month label below -->
-          <text x="650" y="258" text-anchor="middle" fill="#888891" font-size="11" font-weight="500" class="font-sans">Sep</text>
+          <text x="586" y="258" text-anchor="middle" fill="#888891" font-size="11" font-weight="500" class="font-sans">Sep</text>
         </g>
         
         <!-- Month Oct: 195 commits -->
         <g>
           <!-- Base track -->
-          <rect x="698.0" y="145" width="32" height="95" rx="5" fill="#1b1b22" opacity="0.6" />
+          <rect x="634.0" y="145" width="32" height="95" rx="5" fill="#1b1b22" opacity="0.6" />
           <!-- Animated Bar -->
-          <rect class="chart-bar-10" x="698.0" y="147.4" width="32" height="92.6" rx="5" fill="#e54d2e" />
-          <text x="714" y="141.4" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700" class="font-mono">195</text>
+          <rect class="chart-bar-9" x="634.0" y="147.4" width="32" height="92.6" rx="5" fill="#e54d2e" />
+          <text x="650" y="141.4" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700" class="font-mono">195</text>
           <!-- Month label below -->
-          <text x="714" y="258" text-anchor="middle" fill="#888891" font-size="11" font-weight="500" class="font-sans">Oct</text>
+          <text x="650" y="258" text-anchor="middle" fill="#888891" font-size="11" font-weight="500" class="font-sans">Oct</text>
         </g>
         
         <!-- Month Nov: 100 commits -->
         <g>
           <!-- Base track -->
+          <rect x="698.0" y="145" width="32" height="95" rx="5" fill="#1b1b22" opacity="0.6" />
+          <!-- Animated Bar -->
+          <rect class="chart-bar-10" x="698.0" y="192.5" width="32" height="47.5" rx="5" fill="#e54d2e" />
+          <text x="714" y="186.5" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700" class="font-mono">100</text>
+          <!-- Month label below -->
+          <text x="714" y="258" text-anchor="middle" fill="#888891" font-size="11" font-weight="500" class="font-sans">Nov</text>
+        </g>
+        
+        <!-- Month Dec: 0 commits -->
+        <g>
+          <!-- Base track -->
           <rect x="762.0" y="145" width="32" height="95" rx="5" fill="#1b1b22" opacity="0.6" />
           <!-- Animated Bar -->
-          <rect class="chart-bar-11" x="762.0" y="192.5" width="32" height="47.5" rx="5" fill="#e54d2e" />
-          <text x="778" y="186.5" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700" class="font-mono">100</text>
+          <rect class="chart-bar-11" x="762.0" y="237.5" width="32" height="2.5" rx="5" fill="#22222e" />
+          
           <!-- Month label below -->
-          <text x="778" y="258" text-anchor="middle" fill="#888891" font-size="11" font-weight="500" class="font-sans">Nov</text>
+          <text x="778" y="258" text-anchor="middle" fill="#888891" font-size="11" font-weight="500" class="font-sans">Dec</text>
         </g>
         
   </g>

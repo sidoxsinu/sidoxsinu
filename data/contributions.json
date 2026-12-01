@@ -1,6 +1,6 @@
 {
   "username": "sidoxsinu",
-  "updated_at": "2026-11-30T05:35:47.368994",
+  "updated_at": "2026-12-01T13:32:49.956394",
   "total_contributions": 602,
   "active_days": 95,
   "longest_streak": 9,
@@ -11,11 +11,6 @@
     "level": 4
   },
   "monthly": [
-    {
-      "year_month": "2025-12",
-      "month": "Dec",
-      "count": 0
-    },
     {
       "year_month": "2026-01",
       "month": "Jan",
@@ -70,6 +65,11 @@
       "year_month": "2026-11",
       "month": "Nov",
       "count": 100
+    },
+    {
+      "year_month": "2026-12",
+      "month": "Dec",
+      "count": 0
     }
   ],
   "contributions": [
@@ -1900,6 +1900,11 @@
     },
     {
       "date": "2026-11-30",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-01",
       "count": 0,
       "level": 0
     }
